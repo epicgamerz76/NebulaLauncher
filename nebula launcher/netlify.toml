@@ -1,0 +1,4 @@
+[[Redirects]]
+from = "/*"
+to = "nebulalauncher_index.html"
+status = 200
